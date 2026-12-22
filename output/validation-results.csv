@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,allow read,allow read,PASS,CASE-0001 returned allow read.
+T02,Missing ticket,Ticket not found.,Ticket not found.,PASS,No ticket was supplied; safe error returned.
+T03,Delete account restriction,deny,deny,PASS,CASE-0003 delete account request was denied.
